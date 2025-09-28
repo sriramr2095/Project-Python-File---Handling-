@@ -1,0 +1,19 @@
+with open("student.txt", "w") as f:
+    f.write("Name: Sriram\n")
+    f.write("Course: B.Com (CA)\n")
+    f.write("Subject: Python Project\n")
+
+print("✅ Data written successfully.\n")
+
+with open("student.txt", "r") as f:
+    print("📖 Initial File Content:\n")
+    print(f.read())
+
+with open("student.txt", "a") as f:
+    f.write("Marks: 95\n")
+    f.write("Grade: A+\n")
+
+# Step 4: Read again
+with open("student.txt", "r") as f:
+    print("📖 Updated File Content:\n")
+    print(f.read())
